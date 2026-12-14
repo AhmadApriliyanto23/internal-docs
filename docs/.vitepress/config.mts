@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
 
-export default defineConfig({
+export default withMermaid(defineConfig({
   base: '/internal-docs/',
   title: 'Frontend Dev Wiki',
   description: 'Dokumentasi internal aplikasi frontend — Ahmad Apriliyanto',
@@ -69,4 +69,4 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/USERNAME/REPO' },
     ],
   },
-})
+}))
