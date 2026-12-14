@@ -8,7 +8,9 @@ export default withMermaid(defineConfig({
   lang: 'id-ID',
   ignoreDeadLinks: true,
   mermaid: {
-    theme: 'default'
+    startOnLoad: false,
+    securityLevel: 'loose',
+    theme: 'default',
   },
   themeConfig: {
     siteTitle: 'Frontend Dev Wiki',
