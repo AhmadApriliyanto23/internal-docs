@@ -33,6 +33,7 @@ export default defineConfig({
           { text: 'Bridging / logistik', link: '/apps/bridging' },
           { text: 'Dashboard', link: '/apps/dashboard' },
           { text: 'Flutter', link: '/apps/flutter' },
+          { text: 'Aduan IT', link: '/apps/aduan-it' },
         ],
       },
       {
